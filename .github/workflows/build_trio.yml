@@ -16,7 +16,7 @@ env:
 jobs:
   # use a single runner for these sequential steps
   check_status:
-    runs-on: ubuntu-26.04
+    runs-on: avrea-ubuntu-26.04-4-vcpu-8gb
     name: Check status to decide whether to build
     permissions:
       contents: write
@@ -154,7 +154,7 @@ jobs:
   cancel_when_no_build:
     needs: check_status
     name: Cancel run when there is nothing to build
-    runs-on: ubuntu-26.04
+    runs-on: avrea-ubuntu-26.04-4-vcpu-8gb
     permissions:
       actions: write
     if: |
@@ -189,7 +189,7 @@ jobs:
   build:
     name: Build
     needs: [check_certs, check_status]
-    runs-on: xcode-27
+    runs-on: avrea-macos-27-16-vcpu
     permissions:
       contents: write
     if:
