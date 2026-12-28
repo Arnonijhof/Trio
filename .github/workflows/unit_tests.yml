@@ -8,7 +8,7 @@ on:
 jobs:
   algorithm-package:
     name: Algorithm Package (swift test)
-    runs-on: xcode-27
+    runs-on: avrea-macos-27-16-vcpu
     if: github.repository_owner == 'nightscout'
     timeout-minutes: 20
 
@@ -140,7 +140,7 @@ jobs:
 
   test:
     name: Run Unit Tests
-    runs-on: xcode-27
+    runs-on: avrea-macos-27-16-vcpu
     if: github.repository_owner == 'nightscout'
 
     env:
