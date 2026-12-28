@@ -51,7 +51,7 @@ on:
 jobs:
   bump-dev-version:
     if: github.repository_owner == 'nightscout'
-    runs-on: ubuntu-26.04
+    runs-on: avrea-ubuntu-26.04-2-vcpu
 
     steps:
       - name: Checkout repo
