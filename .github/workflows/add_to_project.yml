@@ -11,7 +11,7 @@ on:
 jobs:
   add-to-project:
     name: Add issue to project
-    runs-on: ubuntu-26.04
+    runs-on: avrea-ubuntu-26.04-2-vcpu
     if: github.repository_owner == 'nightscout'
     steps:
       - uses: actions/add-to-project@v1.0.2

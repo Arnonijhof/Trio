@@ -71,7 +71,7 @@ jobs:
   # Parses the sources rather than compiling them, so Linux, no Xcode and no submodules.
   harmonize:
     name: Run Harmonize Rules
-    runs-on: ubuntu-latest
+    runs-on: avrea-ubuntu-latest-2-vcpu
     container: swift:6.1.2-noble
     if: github.repository_owner == 'nightscout'
     # In a container the runner's default shell is sh, whose pipefail is an "Illegal option" (exit 2).
